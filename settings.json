@@ -1,0 +1,7 @@
+{
+    "app_name": "ShortsFactory",
+    "version": "0.1.0",
+    "download_directory": "downloads",
+    "output_directory": "outputs",
+    "theme": "dark"
+}

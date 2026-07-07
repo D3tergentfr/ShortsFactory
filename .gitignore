@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Application files
+downloads/
+outputs/
+temp/
+logs/
+
+# IDE
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
